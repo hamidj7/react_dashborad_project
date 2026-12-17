@@ -50,5 +50,4 @@ Add screenshots of the project here.
 
 ## Author
 Hamidj727
-Your Name
 
