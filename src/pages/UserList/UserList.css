@@ -1,0 +1,32 @@
+.userList{
+    flex: 4;
+}
+.userListUser{
+     display: flex;
+    align-items: center;
+}
+.userListImg{
+     width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+}
+.userListBtnEdit{
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    color: #fff;
+    background-color: #3bb077;
+    margin-right: 20px;
+    cursor: pointer;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.userListIconDelete{
+      color: red;
+    cursor: pointer;
+}
+

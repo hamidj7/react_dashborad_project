@@ -1,0 +1,48 @@
+.features{
+display: flex;
+justify-content: space-around;
+align-items: center;
+margin: 25px 0px;
+}
+.featureItem{
+    box-shadow: 10px 10px 10px 0px rgba(0,0,0,0.75);
+    margin: 0px 20px;
+    padding: 30px;
+    border-radius:10px ;
+    -webkit-border-radius:10px ;
+    -moz-border-radius:10px ;
+    -ms-border-radius:10px ;
+    -o-border-radius:10px ;
+    cursor: pointer;
+    flex: 1;
+}
+
+.featureTitle{
+font-weight: bold;
+font-size: 20px;
+
+}
+.featuteContent{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 18px 0px;
+}
+.featureMoney{
+font-weight: bolder;
+font-size: 30px;
+}
+.featureRate{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.featureSub{
+color: gray;
+}
+.negative{
+color: red;
+}
+.positive{
+    color: green;
+}

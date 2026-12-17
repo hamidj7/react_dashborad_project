@@ -1,0 +1,106 @@
+.widget {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px;
+  margin: 5px;
+}
+.leftWidget {
+  box-shadow: 3px 3px 10px 0px rgba(0, 0, 0, 0.75);
+  flex: 1;
+  margin:0px 5px;
+  padding: 20px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.userItem{
+    margin-top: 6px;
+}
+.widgetTitle {
+  font-weight: bold;
+  font-size: 20px;
+}
+.widgetAvatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin: 10px 0px;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.widgetUser {
+  margin: 10px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.widgetDetails {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.widgetUsername {
+  padding: 5px;
+  font-weight: bold;
+  font-size: 18px;
+}
+.widgetJob {
+  padding: 5px;
+  color: gray;
+}
+.widgetAction {
+  background-color: azure;
+}
+
+.rightWidget {
+  flex: 2;
+   box-shadow: 3px 3px 10px 0px rgba(0, 0, 0, 0.75);
+  border-radius: 10px;
+  margin: 8px;
+  height: 100%;
+  padding: 20px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px
+}
+
+.profileWidget{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: auto 5px;
+
+}
+.usernameWidget{
+  font-weight: 600;
+  font-size: 15px;
+  padding: 5px;
+}
+.Approved{
+  border: none;
+  background-color: rgb(118, 244, 154,0.4);
+  color: rgb(10, 87, 10);
+  padding: 5px;
+  border-radius: 5px;
+}
+.Declined{
+    border: none;
+  background-color: rgba(221, 67, 67, 0.4);
+  color:rgb(249, 53, 53) ;
+  padding: 5px;
+  border-radius: 5px;
+}
+.Pending{
+  border: none;
+  background-color: rgba(115, 189, 241, 0.4);
+  color: rgb(82, 198, 244);
+  padding: 5px;
+  border-radius: 5px;
+}

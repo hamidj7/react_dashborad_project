@@ -11,6 +11,15 @@
 # production
 /build
 
+#Build ouput
+/dist
+
+#Environment variables
+.env
+.env.development
+.env.test
+.env.production
+
 # misc
 .DS_Store
 .env.local
